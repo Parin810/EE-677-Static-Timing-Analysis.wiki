@@ -9,8 +9,8 @@ Things to do:
 * If possible generate a vcd dump for the output of the circuit
 
 Important APIs:
+
 *networkx : <https://networkx.github.io/documentation/networkx-2.0/>
-//
 *SchemDraw : <https://cdelker.bitbucket.io/SchemDraw/SchemDraw.html>
 
 
