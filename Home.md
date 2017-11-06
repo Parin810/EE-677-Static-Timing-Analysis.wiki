@@ -8,6 +8,11 @@ Things to do:
 * Report critical path and Fmax
 * If possible generate a vcd dump for the output of the circuit
 
+Important APIs:
+*networkx : <https://networkx.github.io/documentation/networkx-2.0/>
+*SchemDraw : <https://cdelker.bitbucket.io/SchemDraw/SchemDraw.html>
+
+
 Resources : 
 
 * <https://www.coursera.org/learn/vlsi-cad-layout/lecture/Ju5lx/logic-level-timing-sta-delay-graph-ats-rats-and-slacks>.
